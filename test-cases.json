@@ -1,0 +1,27 @@
+{
+  "known_balances": {
+    "U01": 0,
+    "U02": 1,
+    "U03": 5,
+    "U04": -2,
+    "U05": 4
+  },
+  "known_colors": {
+    "U01": "red",
+    "U02": "yellow",
+    "U03": "none",
+    "U04": "red",
+    "U05": "none"
+  },
+  "new_payment": {
+    "payment_id": "P043",
+    "participant_id": "U01",
+    "date": "2026-12-27",
+    "lessons": 8,
+    "status": "confirmed",
+    "expected_balance": 8
+  },
+  "repeat_payment_id": "P043",
+  "pending_payment": "P042",
+  "attention_ids_count": 9
+}
